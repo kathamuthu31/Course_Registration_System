@@ -15,8 +15,8 @@ import my.muthu.Service.CourseService;
 
 @RestController
 @CrossOrigin(origins = {
-	    "http://127.0.0.1:5500",
-	    "https://your-frontend.vercel.app"
+	    
+	    "https://course-registration-frontend-rose.vercel.app/"
 	})
 public class CourseController {
 	@Autowired
