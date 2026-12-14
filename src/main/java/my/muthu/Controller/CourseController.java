@@ -14,7 +14,10 @@ import my.muthu.Model.CourseRegistry;
 import my.muthu.Service.CourseService;
 
 @RestController
-@CrossOrigin(origins="http://127.0.0.1:5500")
+@CrossOrigin(origins = {
+	    "http://127.0.0.1:5500",
+	    "https://your-frontend.vercel.app"
+	})
 public class CourseController {
 	@Autowired
 	CourseService courseservice;
