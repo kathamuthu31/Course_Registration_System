@@ -25,13 +25,13 @@ public class Course {
 	public void setTrainer(String trainer) {
 		this.trainer = trainer;
 	}
-	public int getDurationInWeeks() {
+	public Integer getDurationInWeeks() {
 		return durationInWeeks;
 	}
-	public void setDurationInWeeks(int durationInWeeks) {
+	public void setDurationInWeeks(Integer durationInWeeks) {
 		this.durationInWeeks = durationInWeeks;
 	}
-	public Course(Integer courseId, String courseName, String trainer, int durationInWeeks) {
+	public Course(Integer courseId, String courseName, String trainer, Integer durationInWeeks) {
 		super();
 		this.courseId = courseId;
 		this.courseName = courseName;
@@ -43,6 +43,6 @@ public class Course {
 	}
 	private String courseName;
 	private String trainer;
-	private int durationInWeeks;
+	private Integer durationInWeeks;
 
 }
