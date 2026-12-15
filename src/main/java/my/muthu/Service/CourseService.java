@@ -12,6 +12,12 @@ import my.muthu.Repository.CourseRepo;
 
 @Service
 public class CourseService {
+
+
+	List<Course> course=new ArrayList<>(Arrays.asList(new Course(1,"Web Development","Sundar Pichai",12),
+			new Course(2,"App Development","Elon Musk",11),new Course(3,"Data Science","Arvind Krishna",4),
+													  new Course(4,"Java Programming","James Gosling",12)));
+	
 	
 	@Autowired
 	CourseRepo courseRepo;
@@ -20,7 +26,7 @@ public class CourseService {
 
 	public List<Course> avilableCourse() {
 		// TODO Auto-generated method stub
-		return courseRepo.findAll();
+		return course;
 	}
 
 	public List<CourseRegistry> entrolledStudents() {
