@@ -6,11 +6,11 @@ import jakarta.persistence.Id;
 @Entity
 public class Course {
 	@Id
-	private String courseId;
-	public String getCourseId() {
+	private Integer courseId;
+	public Integer getCourseId() {
 		return courseId;
 	}
-	public void setCourseId(String courseId) {
+	public void setCourseId(Integer courseId) {
 		this.courseId = courseId;
 	}
 	public String getCourseName() {
@@ -30,6 +30,16 @@ public class Course {
 	}
 	public void setDurationInWeeks(int durationInWeeks) {
 		this.durationInWeeks = durationInWeeks;
+	}
+	public Course(Integer courseId, String courseName, String trainer, int durationInWeeks) {
+		super();
+		this.courseId = courseId;
+		this.courseName = courseName;
+		this.trainer = trainer;
+		this.durationInWeeks = durationInWeeks;
+	}
+	public Course(){
+		
 	}
 	private String courseName;
 	private String trainer;
